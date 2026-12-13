@@ -1,0 +1,8 @@
+.venv/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+*.csv
+*.csv.gz
+submission-top10*.txt
